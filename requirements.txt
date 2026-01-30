@@ -1,13 +1,20 @@
+# Core ML framework
 torch==2.7.1
 torchvision==0.22.1
-qai_hub
-qai_hub_models
+
+# ONNX export and runtime
 onnx
 onnxruntime
 onnxscript
-Pillow
-numpy
+
+# Qualcomm AI Hub (compile & profile)
+qai_hub
+qai_hub_models
+
+# Video processing
 av==16.0.1
+
+# Common dependencies (also required by torchvision)
+numpy
+Pillow
 scipy
-pycocotools
-wheel
